@@ -1,0 +1,276 @@
+/* ================================================================
+   css/footer.css — สไตล์ Footer ด้านล่างของเว็บ
+   ================================================================ */
+
+
+/* ----------------------------------------------------------------
+   1. FOOTER TOP
+---------------------------------------------------------------- */
+.footer {
+  background: #0e0f1e;
+  color: rgba(255,255,255,0.75);
+}
+
+.footer__top {
+  padding: 64px 0 48px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1fr 1.5fr;
+  gap: 48px;
+}
+
+
+/* ----------------------------------------------------------------
+   2. BRAND COLUMN
+---------------------------------------------------------------- */
+.footer__logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+  line-height: 1;
+}
+
+.footer__logo em {
+  font-style: italic;
+  color: #f0b429;
+}
+
+.footer__tagline {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  margin-bottom: 16px;
+}
+
+.footer__col--brand p {
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.footer__social {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.footer__social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.6);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.footer__social a:hover {
+  background: #191a2e;
+  border: 1px solid rgba(240,180,41,0.5);
+  color: #f0b429;
+  transform: translateY(-2px);
+}
+
+
+/* ----------------------------------------------------------------
+   3. LINK COLUMNS
+---------------------------------------------------------------- */
+.footer__heading {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 20px;
+}
+
+.footer__heading::after {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: #f0b429;
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.footer__links li a {
+  display: block;
+  padding: 5px 0;
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.55);
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid transparent;
+}
+
+.footer__links li a:hover {
+  color: #fff;
+  padding-left: 6px;
+  border-bottom-color: rgba(255,255,255,0.08);
+}
+
+
+/* ----------------------------------------------------------------
+   4. CONTACT COLUMN
+---------------------------------------------------------------- */
+.footer__contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.footer__contact-list li {
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.6);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.footer__contact-list li a {
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer__contact-list li a:hover {
+  color: #f0b429;
+  text-decoration: underline;
+}
+
+
+/* ----------------------------------------------------------------
+   5. PAYMENT ICONS
+---------------------------------------------------------------- */
+.footer__payment p {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 10px;
+}
+
+.footer__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.footer__cards span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 0.04em;
+}
+
+
+/* ----------------------------------------------------------------
+   6. FOOTER BOTTOM BAR
+---------------------------------------------------------------- */
+.footer__bottom {
+  background: rgba(0,0,0,0.35);
+  padding: 16px 0;
+}
+
+.footer__bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer__bottom p {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.35);
+  margin: 0;
+}
+
+.footer__bottom-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer__bottom-links li a {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.35);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer__bottom-links li a:hover {
+  color: rgba(255,255,255,0.7);
+}
+
+
+/* ----------------------------------------------------------------
+   7. RESPONSIVE
+---------------------------------------------------------------- */
+@media (max-width: 992px) {
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+
+  .footer__col--brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer__col--brand {
+    grid-column: auto;
+  }
+
+  .footer__bottom-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .footer__bottom-links {
+    justify-content: center;
+  }
+
+  .footer__top {
+    padding: 40px 0 32px;
+  }
+}

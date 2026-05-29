@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="บริษัท ธนกฤต ทรานสปอร์ต เซอร์วิส จำกัด" />
+  <title>บริษัท ธนกฤต ทรานสปอร์ต เซอร์วิส จำกัด</title>
+
+  <!-- ===== FONTS ===== -->
+  <!-- Sarabun สำหรับภาษาไทย + Playfair Display สำหรับ heading ภาษาอังกฤษ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+
+  <!-- ===== CSS FILES ===== -->
+  <!-- แยกไฟล์ CSS ตามส่วน เพื่อง่ายต่อการแก้ไข -->
+  <link rel="stylesheet" href="css/style.css" />      <!-- สไตล์หลักและ layout ทั่วไป -->
+  <link rel="stylesheet" href="css/navbar.css" />     <!-- Navbar / เมนูด้านบน -->
+  <link rel="stylesheet" href="css/footer.css" />     <!-- Footer ด้านล่าง -->
+</head>
+<body>
+
+  <!-- ============================================================
+       SECTION: NAVBAR (เมนูนำทางด้านบน)
+       แก้ไขเมนูได้ใน css/navbar.css และ js/navbar.js
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__container">
+
+      <!-- โลโก้ -->
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-text">TANAKRIT<em>TRANSPORT</em></span>
+        <span class="navbar__logo-sub">Professional Movers Thailand</span>
+      </a>
+
+      <!-- ปุ่มแฮมเบอร์เกอร์ สำหรับมือถือ -->
+      <button class="navbar__toggle" id="navToggle" aria-label="เปิด/ปิดเมนู">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- เมนูหลัก -->
+      <nav class="navbar__menu" id="navMenu">
+        <ul class="navbar__list">
+          <li><a href="#hero" class="navbar__link">หน้าแรก</a></li>
+          <li><a href="#about" class="navbar__link">เกี่ยวกับเรา</a></li>
+
+          <!-- Dropdown: บริการของเรา -->
+          <li class="navbar__dropdown">
+            <a href="#services" class="navbar__link navbar__link--dropdown">
+              บริการของเรา <span class="arrow">▾</span>
+            </a>
+            <ul class="navbar__submenu">
+              <li><a href="#services">ขนย้ายบ้าน คอนโด ห้องพัก</a></li>
+              <li><a href="#services">ขนย้ายสำนักงาน ออฟฟิศ</a></li>
+              <li><a href="#services">ขนย้ายงานจัดแสดงสินค้า</a></li>
+              <li><a href="#services">ขนย้ายเครื่องจักรกลโรงงาน</a></li>
+              <li><a href="#services">ขนย้ายระหว่างประเทศ</a></li>
+              <li><a href="#services">ฝากของและให้เช่าห้องเก็บของ</a></li>
+              <li><a href="#services">บริการสำหรับธุรกิจต่อธุรกิจ</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#why-us" class="navbar__link">ทำไมต้องเป็นเรา</a></li>
+
+          <!-- Dropdown: แหล่งข้อมูล -->
+          <li class="navbar__dropdown">
+            <a href="#news" class="navbar__link navbar__link--dropdown">
+              แหล่งข้อมูล <span class="arrow">▾</span>
+            </a>
+            <ul class="navbar__submenu">
+              <li><a href="#news">ข่าวสารวันนี้</a></li>
+              <li><a href="#news">โปรโมชั่นตอนนี้</a></li>
+              <li><a href="#news">แพ็คเกจราคาเริ่มต้น</a></li>
+              <li><a href="#faq">คำถามที่พบบ่อย</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#contact" class="navbar__link">ติดต่อเรา</a></li>
+          <li><a href="tel:021147574" class="navbar__link navbar__phone">📞 061-312-6784, 097-319-4857, 082-565-2468</a></li>
+        </ul>
+
+        <!-- ปุ่ม CTA ใน navbar -->
+        <div class="navbar__cta">
+          <a href="#contact" class="btn btn--outline">ตรวจสอบราคา</a>
+          <a href="#contact" class="btn btn--primary">จองขนย้าย</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       SECTION: HERO BANNER (แบนเนอร์หลัก)
+       แก้ไขข้อความและสีได้ใน css/style.css ที่ส่วน .hero
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <!-- พื้นหลัง gradient เคลื่อนไหว -->
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <!-- Badge ด้านบน -->
+      <span class="hero__badge">✦ บริการขนย้าย ส่งของ ส่งสินค้า มืออาชีพ ✦</span>
+
+      <h1 class="hero__title">
+        Tanakrit Transport<br />
+        <em>Professional Movers</em>
+      </h1>
+      <p class="hero__subtitle">บริษัทรับบริการขนย้ายครบวงจร ทั่วไทย และ ประเทศใกล้เคียง</p>
+      <p class="hero__desc">
+        โดยที่คุณ<strong>ไม่ต้องทำอะไรเลย</strong> — แพ็คของ ขนย้าย จัดวาง<br />
+        ครอบคลุมทั้งในประเทศและระหว่างประเทศ บริการ 24 ชั่วโมง
+      </p>
+
+      <!-- ปุ่ม CTA หลัก -->
+      <div class="hero__buttons">
+        <a href="#contact" class="btn btn--hero-primary">จองบริการ</a>
+        <a href="#services" class="btn btn--hero-ghost">ดูบริการทั้งหมด</a>
+      </div>
+
+      <!-- สถิติ -->
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <strong>2.9M+</strong>
+          <span>ผู้ใช้บริการ</span>
+        </div>
+        <div class="hero__stat">
+          <strong>120+</strong>
+          <span>ประเทศทั่วโลก</span>
+        </div>
+        <div class="hero__stat">
+          <strong>24 ชม.</strong>
+          <span>บริการตลอดเวลา</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll">
+      <span>เลื่อนดูเพิ่มเติม</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION: ABOUT (เกี่ยวกับเรา)
+       แก้ไขข้อความได้โดยตรงในส่วนนี้
+  ============================================================ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+
+        <!-- รูปภาพฝั่งซ้าย -->
+        <div class="about__image-wrap">
+          <div class="about__image-box">
+            <!-- placeholder รูปภาพ — เปลี่ยนเป็น <img src="images/about.jpg"> ได้เลย -->
+            <div class="about__image-placeholder">
+              <span class="about__icon-big">🚛</span>
+            </div>
+            <!-- Badge ลอยอยู่มุมขวาล่าง -->
+            <div class="about__badge-float">
+              <strong>10+</strong>
+              <span>ปีประสบการณ์</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ข้อความฝั่งขวา -->
+        <div class="about__text">
+          <span class="section-label">เกี่ยวกับเรา</span>
+          <h2 class="section-title">บริการขนย้ายของครบวงจร<br /><em>ธนกฤต ทรานสปอร์ต เซอร์วิส จำกัด</em></h2>
+          <p>
+            เราเป็นบริษัทที่เป็นผู้นำในด้านบริการขนย้ายครบวงจร เริ่มตั้งแต่แพ็คกิ้งสิ่งของ
+            ขนย้ายบ้าน คอนโด ห้องพัก สำนักงาน ร้านค้า เครื่องจักรโรงงาน งานอีเว้นท์
+            งานรับเหมาขนย้าย และขนส่งสินค้า
+          </p>
+          <p>
+            เรารับบริการ <strong>24 ชั่วโมง</strong> ครอบคลุมทั้งในประเทศและระหว่างประเทศ
+            มีรถหลายขนาด เช่น รถกระบะหลังคาสูง รถบรรทุก 4 ล้อ และรถบรรทุก 6 ล้อ
+          </p>
+
+          <!-- Feature list -->
+          <ul class="about__features">
+            <li>✔ บริการ 24 ชั่วโมง ทุกวัน</li>
+            <li>✔ รับประกันความเสียหาย</li>
+            <li>✔ ครอบคลุมกว่า 120 ประเทศ</li>
+            <li>✔ ทีมงานมืออาชีพผ่านการฝึกอบรม</li>
+          </ul>
+
+          <a href="#services" class="btn btn--primary">ดูบริการทั้งหมด →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION: SERVICES (บริการของเรา)
+       เพิ่ม/ลด/แก้ไข card ได้ในส่วนนี้
+       ไอคอนใช้ emoji แทนรูปภาพ — เปลี่ยนเป็น <img> ได้
+  ============================================================ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">บริการของเรา</span>
+        <h2 class="section-title">ครบทุกบริการขนย้าย<br /><em>ที่คุณต้องการ</em></h2>
+      </div>
+
+      <!-- Grid การ์ดบริการ — แต่ละ card แก้ไขได้อิสระ -->
+      <div class="services__grid">
+
+        <!-- Card 1: ขนย้ายบ้าน -->
+        <article class="service-card" data-delay="0">
+          <div class="service-card__icon">🏠</div>
+          <h3 class="service-card__title">ขนย้ายบ้าน คอนโด ห้องพัก</h3>
+          <p class="service-card__desc">
+            บริการขนย้ายที่พักอาศัยครบวงจร แพ็คของ ขนย้าย จัดวาง โดยที่คุณไม่ต้องทำอะไร
+          </p>
+          <a href="#contact" class="service-card__link">อ่านต่อ →</a>
+        </article>
+
+        <!-- Card 2: ขนย้ายสำนักงาน -->
+        <article class="service-card" data-delay="100">
+          <div class="service-card__icon">🏢</div>
+          <h3 class="service-card__title">ขนย้ายสำนักงาน ออฟฟิศ</h3>
+          <p class="service-card__desc">
+            ย้ายออฟฟิศแบบมืออาชีพ ไม่กระทบการดำเนินธุรกิจ ทีมงานผู้เชี่ยวชาญดูแลตลอด
+          </p>
+          <a href="#contact" class="service-card__link">อ่านต่อ →</a>
+        </article>
+
+        <!-- Card 3: งานจัดแสดงสินค้า -->
+        <article class="service-card" data-delay="200">
+          <div class="service-card__icon">🎪</div>
+          <h3 class="service-card__title">ขนย้ายงานจัดแสดงสินค้า</h3>
+          <p class="service-card__desc">
+            ระบบขนย้าย Exhibition ครบวงจร ปลอดภัย ตรงเวลา พร้อมอุปกรณ์ป้องกันมาตรฐานสากล
+          </p>
+          <a href="#contact" class="service-card__link">อ่านต่อ →</a>
+        </article>
+
+        <!-- Card 4: เครื่องจักรโรงงาน -->
+        <article class="service-card" data-delay="300">
+          <div class="service-card__icon">⚙️</div>
+          <h3 class="service-card__title">ขนย้ายเครื่องจักรกลโรงงาน</h3>
+          <p class="service-card__desc">
+            รื้อถอน แพ็คกิ้ง ขนย้าย ติดตั้ง ขนย้ายไลน์ผลิต โดยทีมงานผู้เชี่ยวชาญ
+          </p>
+          <a href="#contact" class="service-card__link">อ่านต่อ →</a>
+        </article>
+
+        <!-- Card 5: ระหว่างประเทศ -->
+        <article class="service-card" data-delay="400">
+          <div class="service-card__icon">✈️</div>
+          <h3 class="service-card__title">ขนย้ายระหว่างประเทศ</h3>
+          <p class="service-card__desc">
+            ครอบคลุมมากกว่า 120 ประเทศทั่วโลก เครือข่ายพันธมิตรระดับสากล
+          </p>
+          <a href="#contact" class="service-card__link">อ่านต่อ →</a>
+        </article>
+
+        <!-- Card 6: ห้องเก็บของ -->
+        <article class="service-card" data-delay="500">
+          <div class="service-card__icon">📦</div>
+          <h3 class="service-card__title">ฝากของและให้เช่าห้องเก็บของ</h3>
+          <p class="service-card__desc">
+            ห้องเก็บของส่วนตัว ระบบรักษาความปลอดภัย เหมาะทั้งระยะสั้นและระยะยาว
+          </p>
+          <a href="#contact" class="service-card__link">อ่านต่อ →</a>
+        </article>
+
+        <!-- Card 7: B2B -->
+        <article class="service-card" data-delay="600">
+          <div class="service-card__icon">🤝</div>
+          <h3 class="service-card__title">บริการสำหรับธุรกิจต่อธุรกิจ</h3>
+          <p class="service-card__desc">
+            พาร์ทเนอร์ขนย้ายสำหรับธุรกิจ สิทธิพิเศษเมื่อใช้บริการบ่อย ราคาพิเศษ
+          </p>
+          <a href="#contact" class="service-card__link">อ่านต่อ →</a>
+        </article>
+
+        <!-- Card 8: บริการเสริม -->
+        <article class="service-card" data-delay="700">
+          <div class="service-card__icon">🧹</div>
+          <h3 class="service-card__title">บริการที่เกี่ยวข้อง</h3>
+          <p class="service-card__desc">
+            ทำความสะอาด ฆ่าเชื้อโรค กำจัดไรฝุ่น ถอดประกอบเฟอร์นิเจอร์ และอื่นๆ
+          </p>
+          <a href="#contact" class="service-card__link">อ่านต่อ →</a>
+        </article>
+
+      </div><!-- /services__grid -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION: PROCESS (ขั้นตอนการให้บริการ)
+       แก้ไขขั้นตอนได้ในส่วนนี้ — ปัจจุบัน 5 ขั้นตอน
+  ============================================================ -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">ขั้นตอนการให้บริการ</span>
+        <h2 class="section-title">ง่ายแค่ <em>5 ขั้นตอน</em></h2>
+      </div>
+
+      <div class="process__steps">
+
+        <!-- ขั้นตอนที่ 1 -->
+        <div class="process__step">
+          <div class="process__num">01</div>
+          <div class="process__icon">📋</div>
+          <h4>วางแผนการบริการก่อน</h4>
+          <p>ประเมินสิ่งของ วางแผนการขนย้าย กำหนดวันเวลา</p>
+        </div>
+
+        <div class="process__arrow">→</div>
+
+        <!-- ขั้นตอนที่ 2 -->
+        <div class="process__step">
+          <div class="process__num">02</div>
+          <div class="process__icon">📦</div>
+          <h4>แพ็คกิ้งสิ่งของ</h4>
+          <p>ห่อหุ้มและบรรจุสิ่งของด้วยวัสดุกันกระแทกคุณภาพสูง</p>
+        </div>
+
+        <div class="process__arrow">→</div>
+
+        <!-- ขั้นตอนที่ 3 -->
+        <div class="process__step">
+          <div class="process__num">03</div>
+          <div class="process__icon">🚛</div>
+          <h4>ขนย้ายของ</h4>
+          <p>ลำเลียงและขนส่งไปยังปลายทางอย่างปลอดภัย</p>
+        </div>
+
+        <div class="process__arrow">→</div>
+
+        <!-- ขั้นตอนที่ 4 -->
+        <div class="process__step">
+          <div class="process__num">04</div>
+          <div class="process__icon">🏠</div>
+          <h4>จัดวางอย่างเป็นระเบียบ</h4>
+          <p>จัดวางสิ่งของในตำแหน่งที่ต้องการ ตามที่ตกลง</p>
+        </div>
+
+        <div class="process__arrow">→</div>
+
+        <!-- ขั้นตอนที่ 5 -->
+        <div class="process__step">
+          <div class="process__num">05</div>
+          <div class="process__icon">✅</div>
+          <h4>ตรวจสอบความเรียบร้อย</h4>
+          <p>ตรวจสอบสิ่งของและยืนยันความเรียบร้อยก่อนเสร็จงาน</p>
+        </div>
+
+      </div><!-- /process__steps -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION: WHY US (ทำไมต้องเป็นเรา)
+       แก้ไข/เพิ่มจุดเด่นได้ที่นี่
+  ============================================================ -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">ทำไมต้องเป็นเรา</span>
+        <h2 class="section-title">ที่หนึ่งในด้านงานขนย้าย</h2>
+      </div>
+
+      <div class="why-us__grid">
+
+        <!-- จุดเด่นแต่ละข้อ — เพิ่ม/ลดได้ -->
+        <div class="why-card">
+          <div class="why-card__icon">👷</div>
+          <h4>ทีมงานมืออาชีพ</h4>
+          <p>พนักงานผ่านการฝึกอบรม มีประสบการณ์ ดูแลของทุกชิ้นอย่างใส่ใจ</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-card__icon">💰</div>
+          <h4>ราคาที่เหมาะสม</h4>
+          <p>โปร่งใส ไม่มีค่าใช้จ่ายซ่อนเร้น มีแพ็คเกจให้เลือกหลากหลาย</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-card__icon">🔒</div>
+          <h4>ขนย้ายอย่างปลอดภัย</h4>
+          <p>ใช้วัสดุกันกระแทกมาตรฐานสากล ห่วงใยทุกสิ่งของเหมือนของตัวเอง</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-card__icon">🛡️</div>
+          <h4>รับประกันความเสียหาย</h4>
+          <p>Good Move Warranty ประกันพื้นฐานและแบบพิเศษ มั่นใจได้ 100%</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-card__icon">⏰</div>
+          <h4>ตรงต่อเวลา</h4>
+          <p>วางแผนรัดกุม ทีมงานมาตรงเวลา ไม่ทำให้คุณรอ</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-card__icon">🚚</div>
+          <h4>ยานพาหนะมาตรฐาน</h4>
+          <p>รถกระบะ รถบรรทุก 4 ล้อ 6 ล้อ พร้อมอุปกรณ์ขนย้ายครบครัน</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-card__icon">📞</div>
+          <h4>บริการ 24 ชั่วโมง</h4>
+          <p>ทีมงานพร้อมรับสายตลอดเวลา แก้ปัญหาได้ทันที</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-card__icon">🏆</div>
+          <h4>ได้รับการรับรองมาตรฐาน</h4>
+          <p>รับรองโดย BSI มาตรฐานสากล ISO ยืนยันคุณภาพงาน</p>
+        </div>
+
+      </div><!-- /why-us__grid -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION: PORTFOLIO (ผลงาน)
+       แสดงตัวอย่างผลงาน — ใส่รูปจริงได้โดยแทน placeholder
+  ============================================================ -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">ผลงานของเรา</span>
+        <h2 class="section-title">ผลงานขนย้ายของ<br /><em>Tanakrit Transport</em></h2>
+      </div>
+
+      <!-- Grid ผลงาน — เปลี่ยน emoji เป็น <img src="..."> ได้เลย -->
+      <div class="portfolio__grid">
+        <div class="portfolio__item"><span>📸 ผลงานที่ 1</span></div>
+        <div class="portfolio__item"><span>📸 ผลงานที่ 2</span></div>
+        <div class="portfolio__item"><span>📸 ผลงานที่ 3</span></div>
+        <div class="portfolio__item"><span>📸 ผลงานที่ 4</span></div>
+        <div class="portfolio__item"><span>📸 ผลงานที่ 5</span></div>
+        <div class="portfolio__item"><span>📸 ผลงานที่ 6</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION: NEWS / BLOG (ข่าวสารและบทความ)
+       แก้ไขบทความได้ในส่วนนี้
+  ============================================================ -->
+  <section class="news" id="news">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">ข่าวสารและบทความ 2025</span>
+        <h2 class="section-title">อัปเดตล่าสุด</h2>
+      </div>
+
+      <div class="news__grid">
+
+        <!-- บทความที่ 1 -->
+        <article class="news-card">
+          <div class="news-card__img">📰</div>
+          <div class="news-card__body">
+            <span class="news-card__tag">รีวิว</span>
+            <h4>รวมรีวิวความประทับใจกับการใช้บริการขนย้ายจาก Tanakrit Transport ประจำปี 2025</h4>
+            <p>รวมรีวิวลูกค้า Tanakrit Transport 2025 | ความประทับใจที่มากกว่าการขนย้าย...</p>
+            <a href="#" class="news-card__link">อ่านต่อ →</a>
+          </div>
+        </article>
+
+        <!-- บทความที่ 2 -->
+        <article class="news-card">
+          <div class="news-card__img">📰</div>
+          <div class="news-card__body">
+            <span class="news-card__tag">รีวิว</span>
+            <h4>รีวิวย้ายบ้านกับ Tanakrit Transport โดยคุณเดียร์ ขนของครบ จบในวันเดียว</h4>
+            <p>ขอบคุณคุณเดียร์ ที่ไว้วางใจบริการของเรา ขนของครบ จบในวันเดียว...</p>
+            <a href="#" class="news-card__link">อ่านต่อ →</a>
+          </div>
+        </article>
+
+        <!-- บทความที่ 3 -->
+        <article class="news-card">
+          <div class="news-card__img">📰</div>
+          <div class="news-card__body">
+            <span class="news-card__tag">รีวิว</span>
+            <h4>ขอบคุณ "เน็ต" รีวิวประสบการณ์ขนย้ายกับ Tanakrit Transport ใน 3 ชั่วโมง!</h4>
+            <p>บริการไวมือโปรใน 3 ชั่วโมง ประทับใจทีมงานเป็นอย่างมาก...</p>
+            <a href="#" class="news-card__link">อ่านต่อ →</a>
+          </div>
+        </article>
+
+        <!-- บทความที่ 4 -->
+        <article class="news-card">
+          <div class="news-card__img">📰</div>
+          <div class="news-card__body">
+            <span class="news-card__tag">รีวิว</span>
+            <h4>ขอบคุณคุณวิทยา ที่กลับมาใช้บริการ Tanakrit Transport อีกครั้ง!</h4>
+            <p>ลูกค้าประจำที่กลับมาใช้บริการซ้ำ บอกเลยว่าประทับใจมาก...</p>
+            <a href="#" class="news-card__link">อ่านต่อ →</a>
+          </div>
+        </article>
+
+      </div><!-- /news__grid -->
+
+      <div class="news__cta">
+        <a href="#" class="btn btn--outline">ดูบทความทั้งหมด</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION: FAQ (คำถามที่พบบ่อย)
+       เพิ่ม/แก้ไข Q&A ได้ในส่วนนี้
+       JavaScript สำหรับ accordion อยู่ใน js/main.js
+  ============================================================ -->
+  <section class="faq" id="faq">
+    <div class="container faq__container">
+      <div class="section-header section-header--center">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">คำถามที่พบบ่อย</h2>
+      </div>
+
+      <div class="faq__list">
+
+        <!-- Q1 -->
+        <div class="faq__item">
+          <button class="faq__question">
+            Tanakrit Transport คือใคร และมีบริการอะไรบ้าง?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>เราเป็นผู้นำด้านบริการขนย้ายครบวงจร ทั้งแพ็คของ ขนย้ายบ้าน คอนโด ห้องพัก สำนักงาน เครื่องจักร ร้านค้า งานอีเวนท์ พร้อมทีมงานมากประสบการณ์ให้บริการตลอด 24 ชั่วโมง ครอบคลุมทั้งในประเทศและระหว่างประเทศ</p>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="faq__item">
+          <button class="faq__question">
+            Tanakrit Transport ให้บริการขนย้ายในพื้นที่ใดบ้าง?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>เรามีบริการครอบคลุมทั่วประเทศไทย ทั้งในกรุงเทพฯ ปริมณฑล และต่างจังหวัด รวมถึงบริการขนย้ายระหว่างประเทศ ผ่านเครือข่ายพันธมิตรระดับสากลกว่า 120 ประเทศ</p>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="faq__item">
+          <button class="faq__question">
+            ค่าบริการขนย้ายคิดอย่างไร?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>ค่าบริการขึ้นอยู่กับปัจจัยต่างๆ เช่น ปริมาณสิ่งของ ระยะทาง จำนวนชั้นของอาคาร ความยากง่ายของงาน บริการเสริมเช่นแพ็คกิ้ง และการเลือกแพ็คเกจ ติดต่อเราเพื่อรับการประเมินราคาฟรี</p>
+          </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="faq__item">
+          <button class="faq__question">
+            Tanakrit Transport มีการรับประกันความเสียหายหรือไม่?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>ใช่ Tanakrit Transport เรารับประกันความเสียหายพื้นฐานและแบบพิเศษตามเงื่อนไข เพื่อให้ลูกค้ามั่นใจได้ว่าการขนย้ายจะเป็นไปอย่างมืออาชีพและโปร่งใส</p>
+          </div>
+        </div>
+
+        <!-- Q5 -->
+        <div class="faq__item">
+          <button class="faq__question">
+            ต้องจองบริการล่วงหน้ากี่วัน?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>งานขนาดเล็กถึงกลางแนะนำจองล่วงหน้าประมาณ 1-3 วัน งานใหญ่ประมาณ 3 วันขึ้นไป แต่ในกรณีเร่งด่วนสามารถติดต่อสอบถามได้ทันที</p>
+          </div>
+        </div>
+
+        <!-- Q6 -->
+        <div class="faq__item">
+          <button class="faq__question">
+            หากเกิดปัญหาหรือมีข้อสงสัย ติดต่อ Tanakrit Transport ได้ทางไหน?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>สามารถติดต่อได้ที่ โทร: 061-312-6784, 097-319-4857, 082-565-2468 | Line OA: @Tanakrit Transport | Email: info@Tanakrit_Transport.com | WhatsApp: +66 61 312 6784 เราพร้อมให้บริการตลอด 24 ชั่วโมง</p>
+          </div>
+        </div>
+
+      </div><!-- /faq__list -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION: CTA BANNER (แถบ Call-to-Action)
+       แก้ไขข้อความหรือสีพื้นหลังได้ใน css/style.css ที่ .cta-banner
+  ============================================================ -->
+  <section class="cta-banner">
+    <div class="container cta-banner__inner">
+      <div class="cta-banner__text">
+        <h2>"อย่าปล่อยให้เรื่องขนย้ายของเป็นเรื่องลำบากอีกต่อไป</h2>
+        <p>ใช้บริการ Tanakrit Transport Professional Movers สิ"</p>
+      </div>
+      <div class="cta-banner__actions">
+        <a href="tel:021147574" class="btn btn--white">📞 โทรหาเราเลย</a>
+        <a href="#contact" class="btn btn--ghost-white">จองออนไลน์</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION: CONTACT (ติดต่อเรา)
+       แก้ไขข้อมูลติดต่อได้ในส่วนนี้
+  ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">ติดต่อเรา</span>
+        <h2 class="section-title">พร้อมให้บริการ<em>ตลอดเวลา</em></h2>
+      </div>
+
+      <div class="contact__grid">
+
+        <!-- ข้อมูลการติดต่อ -->
+        <div class="contact__info">
+          <h3>บริษัท ธนกฤต ทรานสปอร์ต เซอร์วิส จำกัด</h3>
+
+          <ul class="contact__list">
+            <li>
+              <span class="contact__icon">📍</span>
+              <div>
+                <strong>สำนักงานใหญ่:</strong><br />
+                88/145 หมู่บ้านเดอะเกรทบางใหญ่ ต.บางแม่นาง อ.บางใหญ่ จ.นนทบุรี 11140
+              </div>
+            </li>            
+            <li>
+              <span class="contact__icon">📞</span>
+              <div><strong>โทร:</strong> <a href="tel:021147574">061-312-6784, 097-319-4857, 082-565-2468</a></div>
+            </li>
+            <li>
+              <span class="contact__icon">💬</span>
+              <div><strong>Line OA:</strong> @Tanakrit Transport</div>
+            </li>
+            <li>
+              <span class="contact__icon">📧</span>
+              <div><strong>Email:</strong> <a href="mailto:info@goodmovethailand.com">info@Tanakrit_Transport.com</a></div>
+            </li>
+            <li>
+              <span class="contact__icon">🕐</span>
+              <div>
+                <strong>เวลาทำการ:</strong><br />
+                จันทร์ - ศุกร์: 08:00 - 21:00 น.<br />
+                เสาร์ - อาทิตย์: 09:00 - 18:00 น.<br />
+                <em>ฝ่ายดำเนินงานหน้างาน: ทำงาน 24 ชม.</em>
+              </div>
+            </li>
+          </ul>
+
+          <!-- ปุ่มติดต่อด่วน -->
+          <div class="contact__quick">
+            <a href="tel:021147574" class="btn btn--primary">📞 โทรเลย</a>
+            <a href="https://lin.ee/shfFTNd" class="btn btn--line" target="_blank">💬 LINE</a>
+            <a href="mailto:info@goodmovethailand.com" class="btn btn--outline">📧 Email</a>
+          </div>
+        </div>
+
+        <!-- ฟอร์มติดต่อ -->
+        <div class="contact__form-wrap">
+          <h3>ส่งข้อความหาเรา</h3>
+          <!-- ฟอร์มนี้ใช้ action="#" เพื่อ demo — เปลี่ยนเป็น server endpoint จริงได้ -->
+          <form class="contact__form" id="contactForm" action="#" method="POST">
+            <div class="form-group">
+              <label for="name">ชื่อ-นามสกุล *</label>
+              <input type="text" id="name" name="name" placeholder="กรุณากรอกชื่อ" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">เบอร์โทรศัพท์ *</label>
+              <input type="tel" id="phone" name="phone" placeholder="0XX-XXX-XXXX" required />
+            </div>
+            <div class="form-group">
+              <label for="email">อีเมล</label>
+              <input type="email" id="email" name="email" placeholder="example@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="service">บริการที่สนใจ</label>
+              <select id="service" name="service">
+                <option value="">-- เลือกบริการ --</option>
+                <option value="house">ขนย้ายบ้าน/คอนโด</option>
+                <option value="office">ขนย้ายสำนักงาน</option>
+                <option value="factory">ขนย้ายเครื่องจักร</option>
+                <option value="storage">ห้องเก็บของ</option>
+                <option value="international">ขนย้ายระหว่างประเทศ</option>
+                <option value="other">อื่นๆ</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">รายละเอียดเพิ่มเติม</label>
+              <textarea id="message" name="message" rows="4" placeholder="ต้นทาง - ปลายทาง, ปริมาณของ, วันที่ต้องการ..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">ส่งข้อความ</button>
+          </form>
+        </div>
+
+      </div><!-- /contact__grid -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER (ส่วนท้ายของเว็บ)
+       แก้ไขได้ใน css/footer.css
+  ============================================================ -->
+  <footer class="footer" id="footer">
+    <div class="footer__top">
+      <div class="container footer__grid">
+
+        <!-- คอลัมน์ 1: ข้อมูลบริษัท -->
+        <div class="footer__col footer__col--brand">
+          <div class="footer__logo">TANAKRIT<em>TRANSPORT</em></div>
+          <p class="footer__tagline">Professional Movers Thailand</p>
+          <p>บริษัท ธนกฤต ทรานสปอร์ต เซอร์วิส จำกัด</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/goodmoveprofessionalmovers/" target="_blank" aria-label="Facebook">FB</a>
+            <a href="https://www.instagram.com/good_move/" target="_blank" aria-label="Instagram">IG</a>
+            <a href="https://www.youtube.com/channel/UCMwR-OOtScdqPxSkM4ElEJg" target="_blank" aria-label="YouTube">YT</a>
+            <a href="https://page.line.me/goodmove" target="_blank" aria-label="Line">LN</a>
+          </div>
+        </div>
+
+        <!-- คอลัมน์ 2: บริการ -->
+        <div class="footer__col">
+          <h4 class="footer__heading">บริการของเรา</h4>
+          <ul class="footer__links">
+            <li><a href="#services">ขนย้ายบ้าน คอนโด ห้องพัก</a></li>
+            <li><a href="#services">ขนย้ายสำนักงาน ออฟฟิศ</a></li>
+            <li><a href="#services">ขนย้ายเครื่องจักรโรงงาน</a></li>
+            <li><a href="#services">ขนย้ายระหว่างประเทศ</a></li>
+            <li><a href="#services">ฝากของและเช่าห้องเก็บของ</a></li>
+            <li><a href="#services">บริการ B2B</a></li>
+          </ul>
+        </div>
+
+        <!-- คอลัมน์ 3: ลิงก์ด่วน -->
+        <div class="footer__col">
+          <h4 class="footer__heading">ลิงก์ด่วน</h4>
+          <ul class="footer__links">
+            <li><a href="#about">เกี่ยวกับเรา</a></li>
+            <li><a href="#why-us">ทำไมต้องเป็นเรา</a></li>
+            <li><a href="#contact">ตรวจสอบราคา</a></li>
+            <li><a href="#contact">การจองขนย้าย</a></li>
+            <li><a href="#faq">คำถามที่พบบ่อย</a></li>
+            <li><a href="#news">ข่าวสารและบทความ</a></li>
+          </ul>
+        </div>
+
+        <!-- คอลัมน์ 4: ติดต่อ -->
+        <div class="footer__col">
+          <h4 class="footer__heading">ติดต่อเรา</h4>
+          <ul class="footer__contact-list">
+            <li>📞 <a href="tel:021147574">061-312-6784, 097-319-4857, 082-565-2468</a></li>
+            <li>💬 Line: @Tanakrit Transport</li>
+            <li>📧 <a href="mailto:info@goodmovethailand.com">info@Tanakrit_Transport.com</a></li>
+          </ul>
+          <!-- การชำระเงิน -->
+          <div class="footer__payment">
+            <p>ยินดีรับบัตรทุกประเภท</p>
+            <div class="footer__cards">
+              <span>VISA</span>
+              <span>Mastercard</span>
+              <span>QR</span>
+              <span>JCB</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /footer__grid -->
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2025 Tanakrit Transport Professional Worldwide Movers Co.,Ltd. All Rights Reserved.</p>
+        <ul class="footer__bottom-links">
+          <li><a href="#">นโยบายส่วนบุคคล</a></li>
+          <li><a href="#">พันธกิจ</a></li>
+          <li><a href="#faq">คำถามที่พบบ่อย</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       FLOATING BUTTON (ปุ่มลอย - Line / โทร)
+       แก้ไขสีและตำแหน่งได้ใน css/style.css ที่ .float-btn
+  ============================================================ -->
+  <div class="float-btns">
+    <a href="tel:021147574" class="float-btn float-btn--call" aria-label="โทร">
+      📞
+    </a>
+    <a href="https://lin.ee/shfFTNd" class="float-btn float-btn--line" target="_blank" aria-label="Line">
+      💬
+    </a>
+  </div>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="กลับขึ้นด้านบน">↑</button>
+
+
+  <!-- ============================================================
+       JAVASCRIPT FILES
+       js/navbar.js = ควบคุมการทำงานของ navbar (scroll, hamburger)
+       js/main.js   = ฟีเจอร์อื่นๆ (FAQ accordion, animations, form)
+  ============================================================ -->
+  <script src="js/navbar.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
